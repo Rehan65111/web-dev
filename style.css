@@ -2,6 +2,8 @@
   text-align: center;
     font-size: 50px;
     margin-top: 150px;
+    color: antiquewhite;
+    
 }
 
 .project h1 {
@@ -16,6 +18,10 @@ body {
 
 .home p{
     text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    
+    
 }
 
 nav{
@@ -23,14 +29,15 @@ nav{
 
 }
 
-
-
 nav ul {
   display: flex;
   justify-content: center;
   gap: 20px;
   list-style: none;
   padding: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
   }
 
 body {
@@ -44,11 +51,6 @@ nav {
   text-align: center;
 }
 
-nav ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
 
 nav li {
   display: inline;
@@ -63,3 +65,14 @@ nav a {
 nav ul{
   font-family: 'Courier New', Courier, monospace
 }
+
+.home {
+  min-height: 100vh;
+  background-image: url(untitled.png);
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;  
+}
+
+
+
