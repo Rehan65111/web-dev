@@ -74,5 +74,27 @@ nav ul{
   background-repeat: no-repeat;  
 }
 
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.home h1 {
+  animation: fadeUp 1s ease-out;
+}
+
+p {
+  animation: fadeUp 1.5s ease-out;
+}
+
+.home-title {
+  animation: fadeUp 1s ease-out;
+}
 
 
