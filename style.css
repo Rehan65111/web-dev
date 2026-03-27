@@ -31,22 +31,6 @@ nav{
 
 }
 
-@media (max-width: 900px) {
-  .project-img {
-    position: static;
-    display: block;
-    margin: 20px auto;
-  }
-
-  .right-img,
-  .bottom-left,
-  .bottom-right {
-    position: static;
-  }
-}
-
-
-
 nav ul {
   display: flex;
   justify-content: center;
