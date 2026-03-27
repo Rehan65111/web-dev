@@ -159,6 +159,22 @@ nav a:hover::after {
   background-repeat: no-repeat;  
 }
 
+.report {
+  min-height: 100vh;
+  background-image: url(REPORT3.png);
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;  
+}
+
+.video {
+  min-height: 100vh;
+  background-image: url(VIDEO.png);
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;  
+}
+
 .contact {
   min-height: 100vh;
   background-image: url(contactbg.png);
@@ -166,6 +182,7 @@ nav a:hover::after {
   background-position: center;   
   background-repeat: no-repeat;  
 }
+
 
 
 
@@ -307,4 +324,27 @@ p {
   text-align: center;
   margin-top: 20px;
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.terminal {
+  width: 90%;
+  margin: 200px auto;
+  background: black;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  font-family: monospace;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  min-height: 500px;
+  font-size: 20px;
+}
+
+.userrehan {
+  color: #cecece;
+  font-weight: bold;
+}
+
+.terminal p {
+  margin: 15px 0;
+  font-size: 15px
 }
